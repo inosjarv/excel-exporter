@@ -1,0 +1,5 @@
+### Export Users to Excel
+GET http://localhost:10101/api/v1/users/export
+Accept: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+
+>> users_export.xlsx
